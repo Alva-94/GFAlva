@@ -1,0 +1,143 @@
+{
+    "GFALVA-PRECISE.title":"精准",
+    "GFALVA-PRECISE.description":
+    "本回合伤害增加。",
+    "GFALVA-PRECISE.smartDescription":
+    "本回合伤害增加[blue]{Amount}[/blue]点。",
+    
+    "GFALVA-SIGHT.title":"瞄准",
+    "GFALVA-SIGHT.description":
+    "记录本回合精准，下回合获得双倍。",
+
+    "GFALVA-HACK.title":"骇入",
+    "GFALVA-HACK.description":
+    "受到攻击时，攻击者获得格挡，并减少一层骇入。",
+    "GFALVA-HACK.smartDescription":
+    "受到攻击时，攻击者获得[blue]{Amount}[/blue]点格挡，并减少一层骇入。",
+
+    "GFALVA-SELF_HACK.title":"骇入",
+    "GFALVA-SELF_HACK.description":
+    "受到攻击时，攻击者获得格挡，并减少一层骇入。",
+    "GFALVA-SELF_HACK.smartDescription":
+    "受到攻击时，攻击者获得[blue]{Amount}[/blue]点格挡，并减少一层骇入。",
+
+    "GFALVA-WARMUP_SHOT.title":"预热射击",
+    "GFALVA-WARMUP_SHOT.description":
+    "下一张[gold]射击[/gold]牌伤害增加。",
+    "GFALVA-WARMUP_SHOT.smartDescription":
+    "下一张射击牌伤害增加[blue]{Amount}[/blue]。",
+
+    "GFALVA-LURK.title":"潜伏",
+    "GFALVA-LURK.description":
+    "若本回合没有打出[gold]攻击牌[/gold]，回合结束时获得[gold]格挡[/gold]。",
+    "GFALVA-LURK.smartDescription":
+    "若本回合没有打出[gold]攻击牌[/gold]，回合结束时获得[blue]{Amount}[/blue]点[gold]格挡[/gold]。",
+
+    "GFALVA-SNOW_WALKER.title":"雪地漫步者",
+    "GFALVA-SNOW_WALKER.description":
+    "下回合额外抽牌。",
+    "GFALVA-SNOW_WALKER.smartDescription":
+    "下回合额外抽[blue]{Amount}[/blue]张牌。",
+
+    "GFALVA-SNOW_WOLF_HEART.title":"雪狼之心",
+    "GFALVA-SNOW_WOLF_HEART.description":
+    "本回合丢弃一张牌时，对所有敌人寒意。",
+    "GFALVA-SNOW_WOLF_HEART.smartDescription":
+    "本回合丢弃一张牌时，对所有敌人寒意[blue]{Amount}[/blue]。",
+
+    "GFALVA-FOLLOWUP_SHOT.title":"追加射击",
+    "GFALVA-FOLLOWUP_SHOT.description":
+    "对随机敌人造成伤害。",
+    "GFALVA-FOLLOWUP_SHOT.smartDescription":
+    "对随机敌人造成[blue]{Amount}[/blue]点伤害。",
+
+    "GFALVA-LIQUID_N2_FANG.title":"液氮毒刺",
+    "GFALVA-LIQUID_N2_FANG.description":
+    "所有寒意效果增加1",
+    "GFALVA-LIQUID_N2_FANG.smartDescription":
+    "[blue]{Amount}[/blue]回合内，所有寒意效果增加1。",
+
+    "GFALVA-HUNTING_INSTINCT.title":"追猎本能",
+    "GFALVA-HUNTING_INSTINCT.description":
+    "每回合触发，打出攻击牌时，获得{}",
+    "GFALVA-HUNTING_INSTINCT.smartDescription":
+    "每回合触发[blue]{Amount}[/blue]次，打出攻击牌时，获得{energyPrefix:energyIcons(1)}。",
+
+    "GFALVA-AVALANCHE.title":"雪崩",
+    "GFALVA-AVALANCHE.description":
+    "自己获得骇入减少，对敌人骇入增加。",
+    "GFALVA-AVALANCHE.smartDescription":
+    "自己获得骇入减少[blue]{Amount}[/blue]，对敌人骇入增加[blue]{Amount}[/blue]。",
+
+    "GFALVA-ELECTRONIC_WARFARE_SPEC.title":"电子战特化",
+    "GFALVA-ELECTRONIC_WARFARE_SPEC.description":
+    "受到攻击时，攻击者获得格挡，并减少一层骇入",
+    "GFALVA-ELECTRONIC_WARFARE_SPEC.smartDescription":
+    "受到攻击时，攻击者获得[blue]{Amount}[/blue]点格挡，并减少一层骇入",
+
+    "GFALVA-ALVA_LOGISTICS_SPECIALIST.title":"后勤专家",
+    "GFALVA-ALVA_LOGISTICS_SPECIALIST.description":
+    "回复能量时,抽1张牌。",
+
+    "GFALVA-NEURAL_UPGRADE.title":"心智升级",
+    "GFALVA-NEURAL_UPGRADE.description":
+    "回合开始时，对所有敌人骇入。",
+    "GFALVA-NEURAL_UPGRADE.smartDescription":
+    "回合开始时，对所有敌人骇入[blue]{Amount}[/blue]。",
+
+    "GFALVA-SNOW_WOLF_EYE.title":"雪狼之眼",
+    "GFALVA-SNOW_WOLF_EYE.description":
+    "获得的精准增加至1.5倍。",
+
+    "GFALVA-ZERO_DEGREE_PROTOCOL.title":"零度协议",
+    "GFALVA-ZERO_DEGREE_PROTOCOL.description":
+    "造成寒意时，获得等量格挡。",
+
+    "GFALVA-AMBUSH.title":"受伏",
+    "GFALVA-AMBUSH.description":
+    "本回合所有伤害减少[blue]99[/blue]点。",
+
+    "GFALVA-LATE_BLOOMER.title":"大器晚成",
+    "GFALVA-LATE_BLOOMER.description":
+    "获得6点精准，获得2点能量。",
+    "GFALVA-LATE_BLOOMER.smartDescription":
+    "[blue]{Amount}[/blue]回合后，获得6点精准，获得2点能量。",
+
+    "GFALVA-STABILITY_BREAK.title":"稳态失衡",
+    "GFALVA-STABILITY_BREAK.description":
+    "本回合内不能再获得格挡。",
+
+    "GFALVA-COMMAND_EVACUATION.title":"指令：撤离",
+    "GFALVA-COMMAND_EVACUATION.description":
+    "本回合，你不会受到伤害。",
+
+    "GFALVA-HYPOTHERMIA.title":"失温症",
+    "GFALVA-HYPOTHERMIA.description":
+    "对敌人造成寒意效果时，额外造成寒意。",
+    "GFALVA-HYPOTHERMIA.smartDescription":
+    "对敌人造成寒意效果时，额外造成寒意[blue]{Amount}[/blue]。",
+
+    "GFALVA-SOLEMN_ROUGE.title":"沉默嫣红",
+    "GFALVA-SOLEMN_ROUGE.description":
+    "每次对敌方骇入时，额外触发一次。",
+
+    "GFALVA-ANTJE.title":"安提娅",
+    "GFALVA-ANTJE.description":
+    "每回合开始时，获得精准。",
+    "GFALVA-ANTJE.smartDescription":
+    "每回合开始时，获得[blue]{Amount}[/blue]点精准。",
+
+    "GFALVA-THE_DIVING_BELL_AND_THE_DOLL.title":"潜水钟与人偶",
+    "GFALVA-THE_DIVING_BELL_AND_THE_DOLL.description":
+    "每回合结束时，获得格挡。",
+    "GFALVA-THE_DIVING_BELL_AND_THE_DOLL.smartDescription":
+    "每回合结束时，获得剩余手牌数[blue]{Amount}[/blue]倍的格挡。",
+
+    "GFALVA-WISTERIA_TIDINGS.title":"紫藤花信",
+    "GFALVA-WISTERIA_TIDINGS.description":
+    "寒意给予目标的格挡减少50%。",
+
+    "GFALVA-BLESSED_ONE.title":"受祝之人",
+    "GFALVA-BLESSED_ONE.description":
+    "精准在回合结束后不会消失。"
+}

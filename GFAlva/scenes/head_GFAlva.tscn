@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://bf6jwa0pl861l"]
+
+[ext_resource type="Texture2D" uid="uid://cryn3dnffw0ku" path="res://GFAlva/images/head_GFAlva.png" id="1_7ek7y"]
+
+[node name="TextureRect" type="TextureRect"]
+offset_left = 4.9999995
+offset_right = 85.0
+offset_bottom = 80.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_7ek7y")

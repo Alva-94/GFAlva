@@ -1,0 +1,78 @@
+你是一个Python编程专家。请编写一个Python脚本，完成以下任务：
+
+**任务目标：**
+读取Excel文件"资源表GFAlva.xlsx"中的"Cards"工作表，为每一行数据生成一个C#代码文件。
+**具体要求：**
+
+1. **文件命名格式**：`{编号}{ID}.cs`
+   - 例如：编号为1、ID为AlvaStrike → 文件名为 `01AlvaStrike.cs`
+   - 编号不足两位时前面补零（如1→01，2→02）
+
+2. **文件内容格式**：每个文件包含该卡牌的基本信息，格式如下：
+using BaseLib.Abstracts;
+using BaseLib.Extensions;
+using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Combat;
+using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Players;
+using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models.CardPools;
+using MegaCrit.Sts2.Core.Models.Powers;
+using MegaCrit.Sts2.Core.ValueProps;
+using GFAlva.Scripts.Patchs;
+using GFAlva.Scripts.Powers;
+
+namespace GFAlva.Scripts.Cards;
+
+[Pool(typeof(GFAlvaCardPool))]
+public class {ID} : CustomCardModel
+{
+    //基础信息
+    public () {ID}: base(, CardType, CardRarity, TargetType)
+    {
+    }
+
+    //卡图路径
+    public override string PortraitPath => $"res://GFAlva/images/cards/Beta.png";
+
+    //卡牌标签
+    protected override HashSet<CardTag> CanonicalTags =>[
+
+    ];
+
+    //卡牌关键词
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [
+        
+    ];
+
+    //卡牌提示文本
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [
+        
+    ];
+
+    //动态变量
+    protected override IEnumerable<DynamicVar> CanonicalVars => [
+        
+    ];
+
+    //打出效果
+    protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
+    {
+        
+    }
+
+    //升级效果
+    protected override void OnUpgrade()
+    {
+        
+    }
+}
+读取Excel时，跳过第一行表头（如果存在）
+如果"编号"列出现重复值，只保留第一次出现的行，跳过后续重复
+如果"ID"列出现重复值，只保留第一次出现的行，跳过后续重复
+如果某行的"编号"或"ID"为空/None，跳过该行
+资源表GFAlva.xlsx路径为"D:\STS2mod\GFAlva素材\资源表GFAlva.xlsx"
+新建文件保存在D:\STS2mod\GFAlva\Scripts\Cards下

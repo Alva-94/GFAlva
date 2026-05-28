@@ -1,0 +1,4 @@
+﻿=== StunIntent Types ===
+=== StunPower Types ===
+=== MonsterModel Methods (Move/Intent/Stun related) ===
+=== All Stun-related Types ===

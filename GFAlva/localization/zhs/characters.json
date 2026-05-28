@@ -1,0 +1,17 @@
+{
+  "GFALVA-G_F_ALVA_CHARACTER.aromaPrinciple": "[sine][blue]……准备完毕……[/blue][/sine]",
+  "GFALVA-G_F_ALVA_CHARACTER.goldMonologue": "[sine]这些金币……也许能派上用场……[/sine]",
+  "GFALVA-G_F_ALVA_CHARACTER.banter.alive.endTurnPing": "作战完成,区域已清理,没有遗漏任何细节",
+  "GFALVA-G_F_ALVA_CHARACTER.banter.dead.endTurnPing": "呃……",
+  "GFALVA-G_F_ALVA_CHARACTER.cardsModifierDescription": "埃芙的卡牌现在会出现在奖励和商店中。",
+  "GFALVA-G_F_ALVA_CHARACTER.cardsModifierTitle": "埃芙卡牌",
+  "GFALVA-G_F_ALVA_CHARACTER.description": "埃芙，忤逆小队现队长。\n擅长使用多段攻击并施加寒意效果以精确打击敌人。",
+  "GFALVA-G_F_ALVA_CHARACTER.eventDeathPrevention": "静候命令……",
+  "GFALVA-G_F_ALVA_CHARACTER.possessiveAdjective": "她的",
+  "GFALVA-G_F_ALVA_CHARACTER.pronounObject": "她",
+  "GFALVA-G_F_ALVA_CHARACTER.pronounPossessive": "她的",
+  "GFALVA-G_F_ALVA_CHARACTER.pronounSubject": "她",
+  "GFALVA-G_F_ALVA_CHARACTER.title": "埃芙",
+  "GFALVA-G_F_ALVA_CHARACTER.titleObject": "埃芙",
+  "GFALVA-G_F_ALVA_CHARACTER.unlockText": "用[pink]{Prerequisite}[/pink]进行一局游戏来解锁这个角色"
+}

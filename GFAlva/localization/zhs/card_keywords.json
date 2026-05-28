@@ -1,0 +1,13 @@
+{
+    "GFALVA-PENETRATE.title":"穿透",
+    "GFALVA-PENETRATE.description":
+    "无视敌人格挡。",
+
+    "GFALVA-BULLET.title":"子弹",
+    "GFALVA-BULLET.description":
+    "受精准效果影响翻倍。",
+    
+    "GFALVA-SHOT.title":"射击",
+    "GFALVA-SHOT.description":
+    "打出时随机打出手牌中一张子弹牌。"
+}

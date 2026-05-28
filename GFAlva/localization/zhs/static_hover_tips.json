@@ -1,0 +1,7 @@
+{
+    "ALVA-CHILL.title": "寒意",
+    "ALVA-CHILL.description":
+    "使目标失去二倍生命，获得等量格挡。(受精准影响)",
+    "ALVA-CHILL.smartDescription":
+    "使目标失去[blue]{Amount * 2}[/blue]点生命，获得[blue]{Amount}[/blue]点格挡。(受精准影响)"
+}
